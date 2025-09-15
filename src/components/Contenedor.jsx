@@ -1,0 +1,8 @@
+export function Contenedor({ children }) {
+  return (
+   <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 justify-items-center p-4">
+
+      {children}
+    </div>
+  )
+}
